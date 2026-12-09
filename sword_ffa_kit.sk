@@ -1,0 +1,21 @@
+# Sword FFA Kit
+# Gives a diamond sword and full diamond armor when you join the world "sword_FFA".
+
+on join:
+    if player's world is "sword_FFA":
+        # Clear previous kit items to avoid duplicates
+        remove all diamond swords from player's inventory
+        remove all diamond chestplates from player's inventory
+        remove all diamond leggings from player's inventory
+        remove all diamond boots from player's inventory
+
+        # Weapon
+        give player 1 diamond sword
+
+        # Armor
+        equip player with diamond helmet
+        equip player with diamond chestplate
+        equip player with diamond leggings
+        equip player with diamond boots
+
+        send "&aYou received the &bDiamond Sword Kit&a!" to player
